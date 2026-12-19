@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk - Kacang Garing Sihobuk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top-bar">
+  <div class="nav-container">
+    <div class="brand">KACANG SIHOBUK</div>
+    <button class="hamburger" onclick="document.getElementById('navMenu').classList.toggle('open')">☰</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="katalog.html" class="active">Katalog</a></li>
+      <li><a href="detail.html">Detail</a></li>
+      <li><a href="galeri.html">Galeri</a></li>
+      <li><a href="fitur.html">Fitur</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="katalog-wrapper">
+
+  <!-- HEADER KATALOG -->
+  <header class="content-box katalog-header">
+    <span class="badge">KOLEKSI PRODUK ASLI TARUTUNG</span>
+    <h1>Katalog Kacang Garing Sihobuk</h1>
+    <p>
+      Nikmati gurih dan renyahnya Kacang Sihobuk sangrai pasir khas Tanah Batak. 
+      Pilih varian kemasan sesuai kebutuhan camilan harian maupun buah tangan keluarga Anda.
+    </p>
+
+    <!-- FILTER KATEGORI INTERAKTIF -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProduk('semua', this)">Semua Varian (3)</button>
+      <button class="filter-btn" onclick="filterProduk('plastik', this)">Kemasan Plastik</button>
+      <button class="filter-btn" onclick="filterProduk('kaleng', this)">Kemasan Kaleng</button>
+    </div>
+  </header>
+
+  <!-- GRID DAFTAR PRODUK (3 VARIAN) -->
+  <section class="katalog-grid">
+
+    <!-- PRODUK 1: 250 GR - Rp 10.000 -->
+    <article class="content-box produk-card" data-kategori="plastik">
+      <div class="produk-img-box" onclick="bukaModal('Kacang Sihobuk Praktis (250 GR)', 'Rp 10.000', 'image_da4ca342.jpg', 'Kemasan praktis 250 gram yang pas untuk teman minum kopi dan camilan perjalanan.')">
+        <span class="label-varian">Ekonomis</span>
+        <span class="zoom-hint">🔍 Lihat Foto</span>
+        <img src="image_da4ca342.jpg" alt="Kacang Sihobuk Kemasan 250 Gram">
+      </div>
+      <div class="produk-body">
+        <div class="meta-row">
+          <span class="ukuran-tag">⚖️ 250 GR</span>
+          <span class="stok-tag">● Tersedia</span>
+        </div>
+        <h3>Kacang Sihobuk Praktis</h3>
+        <p class="produk-desc">
+          Ukuran pas untuk teman minum kopi, camilan santai, atau bekal perjalanan.
+        </p>
+        <div class="harga-box">
+          <span class="harga-label">Harga Satuan</span>
+          <div class="produk-harga">Rp 10.000</div>
+        </div>
+        <div class="produk-actions">
+          <a href="detail.html" class="btn-detail">Detail</a>
+          <a href="kontak.html" class="btn-pesan">Pesan</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUK 2: 500 GR - Rp 20.000 -->
+    <article class="content-box produk-card" data-kategori="plastik">
+      <div class="produk-img-box" onclick="bukaModal('Kacang Sihobuk Keluarga (500 GR)', 'Rp 20.000', 'image_542d980.jpg', 'Kemasan favorit ukuran 500 gram untuk sajian meja tamu dan kumpul keluarga.')">
+        <span class="label-varian terlaris">🔥 Terlaris</span>
+        <span class="zoom-hint">🔍 Lihat Foto</span>
+        <img src="image_542d980.jpg" alt="Kacang Sihobuk Kemasan 500 Gram">
+      </div>
+      <div class="produk-body">
+        <div class="meta-row">
+          <span class="ukuran-tag">⚖️ 500 GR</span>
+          <span class="stok-tag">● Tersedia</span>
+        </div>
+        <h3>Kacang Sihobuk Keluarga</h3>
+        <p class="produk-desc">
+          Kemasan favorit untuk sajian hangat di meja tamu saat berkumpul bersama keluarga.
+        </p>
+        <div class="harga-box">
+          <span class="harga-label">Harga Satuan</span>
+          <div class="produk-harga">Rp 20.000</div>
+        </div>
+        <div class="produk-actions">
+          <a href="detail.html" class="btn-detail">Detail</a>
+          <a href="kontak.html" class="btn-pesan">Pesan</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- PRODUK 3: KEMASAN KALENG - Rp 300.000 -->
+    <article class="content-box produk-card" data-kategori="kaleng">
+      <div class="produk-img-box" onclick="bukaModal('Kacang Sihobuk Kaleng Eksklusif', 'Rp 300.000', 'image_35e415ec.jpg', 'Kemasan kaleng besar dan kokoh, menjaga kerenyahan tetap awet untuk pengiriman luar kota dan buah tangan.')">
+        <span class="label-varian eksklusif">👑 Eksklusif</span>
+        <span class="zoom-hint">🔍 Lihat Foto</span>
+        <img src="image_35e415ec.jpg" alt="Kacang Sihobuk Kemasan Kaleng">
+      </div>
+      <div class="produk-body">
+        <div class="meta-row">
+          <span class="ukuran-tag">🥫 KALENG BESAR</span>
+          <span class="stok-tag">● Tersedia</span>
+        </div>
+        <h3>Kacang Sihobuk Kaleng</h3>
+        <p class="produk-desc">
+          Kemasan kaleng kokoh yang menjaga kerenyahan lebih lama untuk oleh-oleh jarak jauh.
+        </p>
+        <div class="harga-box">
+          <span class="harga-label">Harga Satuan</span>
+          <div class="produk-harga">Rp 300.000</div>
+        </div>
+        <div class="produk-actions">
+          <a href="detail.html" class="btn-detail">Detail</a>
+          <a href="kontak.html" class="btn-pesan">Pesan</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- BANNER JAMINAN KUALITAS -->
+  <section class="info-pengiriman">
+    <h3>✨ Garansi Sangrai Pasir Asli Tarutung ✨</h3>
+    <p>
+      Diproses tanpa minyak goreng dan tanpa bahan pengawet. Setiap pesanan dikemas rapat 
+      dengan pelindung kardus tebal agar kacang tetap utuh dan renyah hingga ke tangan Anda.
+    </p>
+  </section>
+
+</div>
+
+<!-- MODAL POP-UP PRATINJAU PRODUK -->
+<div id="produkModal" class="modal-overlay" onclick="tutupModal(event)">
+  <div class="modal-card">
+    <button class="modal-close" onclick="tutupModalLangsung()">✕</button>
+    <img id="modalImg" src="" alt="Pratinjau Produk">
+    <div class="modal-info">
+      <h3 id="modalJudul"></h3>
+      <div id="modalHarga" class="modal-harga"></div>
+      <p id="modalDeskripsi"></p>
+      <a href="kontak.html" class="btn-pesan" style="display:block; margin-top:15px;">Lanjut ke Pemesanan</a>
+    </div>
+  </div>
+</div>
+
+<!-- JAVASCRIPT FILTER & MODAL -->
+<script>
+  function filterProduk(kategori, tombolAktif) {
+    const semuaTombol = document.querySelectorAll('.filter-btn');
+    semuaTombol.forEach(btn => btn.classList.remove('active'));
+    tombolAktif.classList.add('active');
+
+    const semuaKartu = document.querySelectorAll('.produk-card');
+    semuaKartu.forEach(kartu => {
+      if (kategori === 'semua' || kartu.getAttribute('data-kategori') === kategori) {
+        kartu.style.display = 'flex';
+      } else {
+        kartu.style.display = 'none';
+      }
+    });
+  }
+
+  function bukaModal(judul, harga, gambar, deskripsi) {
+    document.getElementById('modalJudul').innerText = judul;
+    document.getElementById('modalHarga').innerText = harga;
+    document.getElementById('modalImg').src = gambar;
+    document.getElementById('modalDeskripsi').innerText = deskripsi;
+    document.getElementById('produkModal').style.display = 'flex';
+  }
+
+  function tutupModalLangsung() {
+    document.getElementById('produkModal').style.display = 'none';
+  }
+
+  function tutupModal(event) {
+    if (event.target.id === 'produkModal') {
+      tutupModalLangsung();
+    }
+  }
+</script>
+
+</body>
+</html>

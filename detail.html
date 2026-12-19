@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Produk & Proses - Kacang Garing Sihobuk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="top-bar">
+  <div class="nav-container">
+    <div class="brand">KACANG SIHOBUK</div>
+    <button class="hamburger" onclick="document.getElementById('navMenu').classList.toggle('open')">☰</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="katalog.html">Katalog</a></li>
+      <li><a href="detail.html" class="active">Detail</a></li>
+      <li><a href="galeri.html">Galeri</a></li>
+      <li><a href="fitur.html">Fitur</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="detail-wrapper">
+
+  <!-- 1. HEADER & TAB PILIHAN VARIAN -->
+  <header class="content-box detail-header">
+    <span class="badge">SPESIFIKASI & PROSES PRODUKSI</span>
+    <h1>Detail Produk Kacang Garing Sihobuk</h1>
+    <p>
+      Pilih ukuran kemasan di bawah ini untuk melihat rincian spesifikasi, komposisi alami, 
+      serta peralatan tradisional yang digunakan dalam setiap tahap pembuatannya.
+    </p>
+
+    <div class="varian-tabs">
+      <button class="tab-btn active" onclick="pilihVarian('250gr', this)">Kemasan 250 GR</button>
+      <button class="tab-btn" onclick="pilihVarian('500gr', this)">Kemasan 500 GR</button>
+      <button class="tab-btn" onclick="pilihVarian('kaleng', this)">Kemasan Kaleng</button>
+    </div>
+  </header>
+
+  <!-- 2. SPESIFIKASI VARIAN TERPILIH (2 Kolom: Foto + Tabel Rincian) -->
+  <section class="content-box detail-utama">
+    <div class="detail-img-box">
+      <span class="badge-asli">100% Sangrai Pasir Tarutung</span>
+      <img id="detailFoto" src="image_da4ca342.jpg" alt="Foto Kemasan Kacang Sihobuk">
+    </div>
+
+    <div class="detail-info-box">
+      <span id="detailKategori" class="kategori-label">KEMASAN PLASTIK PRAKTIS</span>
+      <h2 id="detailNama">Kacang Garing Sihobuk (250 GR)</h2>
+      <div id="detailHarga" class="detail-harga">Rp 10.000</div>
+      <p id="detailDeskripsi" class="detail-desc">
+        Kemasan praktis ukuran 250 gram yang pas sebagai teman minum kopi, camilan santai sehari-hari, 
+        maupun bekal ringan saat bepergian.
+      </p>
+
+      <table class="spec-table">
+        <tr>
+          <th>Berat Bersih</th>
+          <td id="specBerat">250 Gram</td>
+        </tr>
+        <tr>
+          <th>Jenis Kemasan</th>
+          <td id="specKemasan">Plastik Tebal Sealed (Kedap Udara)</td>
+        </tr>
+        <tr>
+          <th>Estimasi Porsi</th>
+          <td id="specPorsi">1 – 2 Orang</td>
+        </tr>
+        <tr>
+          <th>Masa Simpan</th>
+          <td id="specSimpan">Hingga 2 Bulan (Dalam wadah tertutup rapat)</td>
+        </tr>
+        <tr>
+          <th>Asal Produksi</th>
+          <td>Desa Sihobuk, Tarutung, Tapanuli Utara</td>
+        </tr>
+      </table>
+
+      <div class="detail-actions">
+        <a href="kontak.html" class="btn-pesan">Pesan Varian Ini</a>
+        <a href="katalog.html" class="btn-detail">Kembali ke Katalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. KOMPOSISI & SARAN PENYIMPANAN (Grid 2 Kolom) -->
+  <section class="grid-dua">
+    <div class="content-box info-card">
+      <span class="badge">BAHAN ALAMI</span>
+      <h3>Komposisi & Kualitas Pangan</h3>
+      <ul class="check-list">
+        <li><strong>Kacang Tanah Lokal Pilihan:</strong> Dipilih dari biji yang padat, utuh, dan segar.</li>
+        <li><strong>Garam Dapur Alami:</strong> Memberikan rasa gurih meresap tanpa penyedap buatan.</li>
+        <li><strong>Air Bersih Pegunungan:</strong> Digunakan untuk proses pencucian dan perendaman.</li>
+        <li><strong>Tanpa Minyak & Pengawet:</strong> Lebih sehat, kering, tidak tengik, dan aman dikonsumsi.</li>
+      </ul>
+    </div>
+
+    <div class="content-box info-card">
+      <span class="badge">TIPS PERAWATAN</span>
+      <h3>Saran Penyajian & Penyimpanan</h3>
+      <ul class="check-list">
+        <li><strong>Sajian Hangat:</strong> Sangat nikmat disantap bersama kopi hitam atau teh manis hangat.</li>
+        <li><strong>Tutup Rapat Kembali:</strong> Segera lipat klip plastik atau tutup kaleng rapat-rapat setelah dibuka.</li>
+        <li><strong>Hindari Tempat Lembap:</strong> Simpan di suhu ruang yang kering dan tidak terkena sinar matahari langsung.</li>
+        <li><strong>Jaga Kerenyahan:</strong> Jika disimpan di wadah kedap udara, kerenyahan tetap terjaga berminggu-minggu.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. ALAT PENGERJAAN & TAHAPAN PROSES (Menampilkan Foto Alat) -->
+  <section class="content-box alat-section">
+    <div class="alat-media">
+      <img src="IMG_20261218_155710_066.jpg" alt="Peralatan Sangrai Pasir Kacang Sihobuk">
+      <small>Peralatan sangrai tradisional yang digunakan untuk mematangkan Kacang Sihobuk secara merata.</small>
+    </div>
+
+    <div class="alat-content">
+      <span class="badge">TEKNIK TRADISIONAL</span>
+      <h2>Peralatan & Alur Pengerjaan</h2>
+      <p>
+        Keunikan rasa Kacang Sihobuk terletak pada penggunaan alat-alat masak tradisional yang menjaga 
+        suhu pemanggangan tetap stabil tanpa menggunakan setetes pun minyak goreng:
+      </p>
+
+      <div class="alur-list">
+        <div class="alur-item">
+          <span class="alur-no">1</span>
+          <div>
+            <strong>Penyortiran & Perendaman</strong>
+            <p>Kacang dicuci bersih lalu direndam dalam larutan air garam alami selama semalaman.</p>
+          </div>
+        </div>
+
+        <div class="alur-item">
+          <span class="alur-no">2</span>
+          <div>
+            <strong>Pemanasan Kuali & Pasir Bersih</strong>
+            <p>Pasir hitam pilihan dipanaskan di dalam kuali besi besar di atas tungku api kayu bakar.</p>
+          </div>
+        </div>
+
+        <div class="alur-item">
+          <span class="alur-no">3</span>
+          <div>
+            <strong>Penyangraian & Pengadukan</strong>
+            <p>Kacang diaduk terus-menerus bersama pasir panas selama berjam-jam hingga matang renyah merata.</p>
+          </div>
+        </div>
+
+        <div class="alur-item">
+          <span class="alur-no">4</span>
+          <div>
+            <strong>Pengayakan & Pendinginan</strong>
+            <p>Kacang diayak menggunakan ayakan tradisional untuk memisahkan pasir, lalu didinginkan sebelum dikemas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- JAVASCRIPT UNTUK MENGGANTI DETAIL VARIAN PRODUK -->
+<script>
+  const dataVarian = {
+    '250gr': {
+      kategori: 'KEMASAN PLASTIK PRAKTIS',
+      nama: 'Kacang Garing Sihobuk (250 GR)',
+      harga: 'Rp 10.000',
+      foto: 'image_da4ca342.jpg',
+      deskripsi: 'Kemasan praktis ukuran 250 gram yang pas sebagai teman minum kopi, camilan santai sehari-hari, maupun bekal ringan saat bepergian.',
+      berat: '250 Gram',
+      kemasan: 'Plastik Tebal Sealed (Kedap Udara)',
+      porsi: '1 – 2 Orang',
+      simpan: 'Hingga 2 Bulan (Dalam wadah tertutup rapat)'
+    },
+    '500gr': {
+      kategori: 'KEMASAN PLASTIK KELUARGA',
+      nama: 'Kacang Garing Sihobuk (500 GR)',
+      harga: 'Rp 20.000',
+      foto: 'image_542d980.jpg',
+      deskripsi: 'Kemasan favorit ukuran 500 gram dengan isi lebih banyak, cocok untuk sajian meja tamu dan dinikmati bersama keluarga di rumah.',
+      berat: '500 Gram',
+      kemasan: 'Plastik Tebal Sealed (Kedap Udara)',
+      porsi: '3 – 5 Orang',
+      simpan: 'Hingga 2 Bulan (Dalam wadah tertutup rapat)'
+    },
+    'kaleng': {
+      kategori: 'KEMASAN KALENG EKSKLUSIF',
+      nama: 'Kacang Garing Sihobuk (Kemasan Kaleng)',
+      harga: 'Rp 300.000',
+      foto: 'image_35e415ec.jpg',
+      deskripsi: 'Kemasan kaleng berukuran besar yang kokoh dan kedap udara, dirancang khusus untuk menjaga kerenyahan tetap awet untuk pengiriman luar kota maupun oleh-oleh besar.',
+      berat: 'Kemasan Kaleng Besar (Isi Penuh)',
+      kemasan: 'Kaleng Logam Rapat & Pelindung Kardus',
+      porsi: 'Sajian Acara / Keluarga Besar',
+      simpan: 'Hingga 3 Bulan (Tutup kaleng rapat setelah dibuka)'
+    }
+  };
+
+  function pilihVarian(kode, tombolAktif) {
+    document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+    tombolAktif.classList.add('active');
+
+    const item = dataVarian[kode];
+    document.getElementById('detailKategori').innerText = item.kategori;
+    document.getElementById('detailNama').innerText = item.nama;
+    document.getElementById('detailHarga').innerText = item.harga;
+    document.getElementById('detailFoto').src = item.foto;
+    document.getElementById('detailDeskripsi').innerText = item.deskripsi;
+    document.getElementById('specBerat').innerText = item.berat;
+    document.getElementById('specKemasan').innerText = item.kemasan;
+    document.getElementById('specPorsi').innerText = item.porsi;
+    document.getElementById('specSimpan').innerText = item.simpan;
+  }
+</script>
+
+</body>
+</html>
